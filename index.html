@@ -1,0 +1,136 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><base target="_top"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>RX | تمريني</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f4f6;color:#17181c;font:17px/1.6 "Segoe UI",Roboto,Tahoma,Arial,sans-serif}h1,h2,h3,p{margin:0}main{max-width:620px;margin:auto;padding:0 14px 120px}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+header{background:#111;color:#fff;border-radius:0 0 22px 22px;margin:0 -14px 14px;padding:14px 20px 18px}.logo{height:58px}.top{display:flex;justify-content:space-between;align-items:center}.top b{background:#2a2a2e;border-radius:99px;padding:6px 14px;font-size:15px}h1{font-size:24px;margin-top:8px}
+.bar{height:10px;border-radius:9px;background:#3a3a40;margin-top:10px;overflow:hidden}.bar i{display:block;height:100%;background:#e5102e;border-radius:9px}.small{font-size:14px;color:#5d636e}header .small{color:#d4d4da}
+.weeks,.days{display:flex;gap:6px;margin-bottom:10px}.weeks button,.days button{flex:1;min-height:46px;border:2px solid transparent;border-radius:12px;background:#fff;font-weight:600;padding:4px 2px}.weeks [aria-pressed=true]{background:#111;color:#fff}.days button{font-size:13px;line-height:1.35}.days [aria-pressed=true]{border-color:#e5102e}.days .ok{background:#dcf5e3;color:#0d5127}
+.month{width:100%;border:0;border-radius:16px;padding:15px;background:#e5102e;color:#fff;font-weight:700;font-size:18px;margin-bottom:12px}
+.card{background:#fff;border-radius:16px;padding:14px 16px;margin-bottom:10px}.card.dark{background:#111;color:#fff}.card.dark h2{direction:ltr;text-align:right}.card.dark p{color:#d4d4da;font-size:15px}h2{font-size:24px;line-height:1.3}
+.ex h3{direction:ltr;text-align:left;font-size:18px;line-height:1.35}.ex h3 em{font-style:normal;background:#e5102e;color:#fff;border-radius:7px;padding:1px 8px;font-size:14px;margin-right:7px}.dose{direction:ltr;text-align:left;color:#c00d27;font-weight:700}.last:empty{display:none}.last{margin-top:9px;padding:7px 0 9px;border-radius:14px;background:linear-gradient(100deg,#fff3d1,#ffe3b0);box-shadow:inset 0 0 0 1px #f6cf83;color:#6b4300;font-size:14px;text-align:center}.last span{display:block;font-weight:700;margin-bottom:5px}.last div{display:flex;gap:8px}.last b,.last i{flex:1;min-width:0;font-style:normal;font-weight:700}.last b{flex:1.35}.last u{text-decoration:none;display:inline-block;min-width:34px;line-height:26px;padding:2px 6px;border-radius:99px;background:#fff;box-shadow:0 0 0 2px #f0a92b;color:#17181c;font-size:16px}.last b u{background:#17181c;box-shadow:none;color:#ffd36b;padding:2px 11px;white-space:nowrap}
+.grid{display:flex;gap:8px;margin-top:8px}.grid label{flex:1;min-width:0;font-size:13px;color:#5d636e;text-align:center}.grid .kg{flex:1.35}.grid input{display:block;width:100%;height:50px;border:2px solid #d4d7de;border-radius:11px;text-align:center;font-size:20px;font-weight:700;color:#17181c;background:#fff;direction:ltr}.grid .kg input{background:#fff3f4;border-color:#f0a9b3}
+.check{display:flex;gap:12px;align-items:center;min-height:48px;font-weight:600}.check input{width:26px;height:26px;accent-color:#e5102e;flex:none}
+fieldset{border:0;margin:0;min-width:0}legend,.q{font-weight:600;padding:0;margin-bottom:8px;display:block}legend{float:right;width:100%}legend+*{clear:both}main h3{margin:18px 0 8px}.ex h3{margin:0}.opts{display:flex;flex-wrap:wrap;gap:6px}.opts label{position:relative;flex:1 0 auto}.opts input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.opts span{display:block;min-width:42px;padding:9px 6px;text-align:center;border-radius:10px;background:#eceef2;font-weight:600}.opts input:checked+span{background:#111;color:#fff}.ends{display:flex;justify-content:space-between;font-size:13px;color:#5d636e;margin-top:4px}
+.field{width:100%;border:2px solid #d4d7de;border-radius:11px;padding:10px 12px;background:#fff;min-height:50px}textarea.field{min-height:84px;resize:vertical}
+.mine h3{color:#c00d27;font-size:21px;margin-bottom:0}.mine p{margin-bottom:8px}.rate{display:flex;align-items:center;gap:8px;border-top:1px solid #e6e7eb;padding:7px 0}.rate label{flex:1;direction:ltr;text-align:right;font-size:15px;line-height:1.3}.rate select{width:148px;flex:none;padding:6px;min-height:46px;font-size:15px}.stop{background:#d90d2b;color:#fff;border-radius:14px;padding:12px 14px;margin-top:10px;font-weight:600}.err{color:#b00a22;font-weight:600;text-align:center;margin-bottom:8px}
+.save{position:fixed;left:0;right:0;bottom:0;background:#f3f4f6;border-top:1px solid #dcdfe5;padding:10px 14px calc(10px + env(safe-area-inset-bottom))}.save button{display:block;width:100%;max-width:592px;margin:auto;min-height:54px;border:0;border-radius:14px;background:#e5102e;color:#fff;font-size:19px;font-weight:700}.save button:disabled{background:#6b7079}
+:focus-visible,.opts input:focus-visible+span{outline:3px solid #1c5fd4;outline-offset:2px}a.wa{display:block;background:#0b7a3e;color:#fff;border-radius:14px;padding:15px;font-size:19px;font-weight:700;text-decoration:none}.done{text-align:center;padding:34px 18px}.done b{font-size:54px;display:block}[hidden]{display:none!important}
+</style></head><body><main id="app"></main><script>
+// نفس الصفحة بتشتغل بطريقتين: من Google (DATA جاية جاهزة)، أو النسخة السريعة (API = لينك Google، والبيانات بتيجي في الخلفية)
+const DATA=/*DATA*/null, API="https://script.google.com/macros/s/AKfycbx2P4GFq3nAtX59J8Cw86IAol-vK1eirtNi1cKtkJHAOcrCf_7qyQ4KNwojSGA192yo/exec", K=DATA?DATA.k:(location.hash.match(/^#([0-9a-f]{64})$/)||[])[1];
+let S, P, F, work, week, day, view='log', busy=false, party=false, touched=false, saves=0;
+function use(s){S=s;P=s.program;F=!!P.female;work=P.days.filter(d=>d.kind!=='rest')}
+const t=(f,m)=>F?f:m, app=document.getElementById('app');
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const log=(w,d)=>S.logs[w+'-'+d];
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}},set(k,v){try{v===null?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+const draftKey=()=>'rx-'+K.slice(0,8)+'-'+P.block+'-'+(view==='month'?'m':week+'-'+day);
+// الأرقام العربي ٠-٩ والفاصلة تتحول لأرقام عادية
+const digits=s=>String(s).replace(/[٠-٩]/g,c=>'٠١٢٣٤٥٦٧٨٩'.indexOf(c)).replace(/[٫,،]/g,'.').replace(/[^\d.]/g,'').replace(/(\..*)\./g,'$1');
+const LOGO='<svg class="logo" viewBox="-22 -8 212 116" role="img" aria-label="RX"><g transform="skewX(-10)"><path fill="#fff" fill-rule="evenodd" d="M0 0H56a30 30 0 0 1 12 57L92 100H60L38 60H27V100H0ZM27 23V39H52a8 8 0 0 0 0-16Z"/><path fill="#e5102e" stroke="#111" stroke-width="8" paint-order="stroke" d="M70 0h33l19 30 24-30h35L138 49l36 51h-33l-21-31-24 31H60l43-51Z"/></g></svg>';
+
+function next(){for(let w=1;w<=P.weeks;w++)for(const d of work)if(!log(w,d.n))return [w,d.n];return [P.weeks,work[work.length-1].n]}
+const scale=(name,q,lo,hi,a,b)=>`<fieldset class="card" data-q="${name}"><legend>${q}</legend><div class="opts">${Array.from({length:b-a+1},(_,i)=>a+i).map(n=>`<label><input type="radio" name="${name}" value="${n}"><span>${n}</span></label>`).join('')}</div><div class="ends"><span>${lo}</span><span>${hi}</span></div></fieldset>`;
+const pick=(name,q,list)=>`<fieldset class="card" data-q="${name}"><legend>${q}</legend><div class="opts">${list.map(v=>`<label><input type="radio" name="${name}" value="${esc(v)}"><span>${esc(v)}</span></label>`).join('')}</div></fieldset>`;
+const many=(name,q,list)=>`<fieldset class="card" data-q="${name}"><legend>${q}</legend><div class="opts">${list.map(v=>`<label><input type="checkbox" name="${name}" value="${esc(v)}"><span>${esc(v)}</span></label>`).join('')}</div></fieldset>`;
+const field=(name,q,hint,num)=>`<div class="card"><label class="q" for="f-${name}">${q}</label>${num?`<input class="field" id="f-${name}" name="${name}" inputmode="decimal" data-num placeholder="${hint||''}">`:`<textarea class="field" id="f-${name}" name="${name}" maxlength="450" placeholder="${hint||''}"></textarea>`}</div>`;
+const select=(name,q)=>`<div class="card"><label class="q" for="f-${name}">${q}</label><select class="field" id="f-${name}" name="${name}"><option value="">${t('اختاري','اختار')}</option>${[...new Set(P.days.filter(d=>d.kind==='lift').flatMap(d=>d.ex.map(e=>e.name)))].map(n=>`<option>${esc(n)}</option>`).join('')}</select></div>`;
+const STOP=()=>`<div class="stop" id="stop" role="alert" hidden>${t('وقّفي التمرين وكلمي','وقّف التمرين وكلم')} كابتن رضا دلوقتي. لو الوجع أو النهجان مش بيهدى، أو حصل إغماء: الطوارئ على طول.</div>`;
+
+function head(){const n=Object.keys(S.logs).length,all=P.weeks*work.length;return `<header><div class="top">${LOGO}<b>شهر ${P.block}</b></div><h1>أهلًا يا ${esc(S.name)} 👋</h1><p class="small">${n?`خلّصتي ${n} يوم من ${all}`.replace('خلّصتي',t('خلّصتي','خلّصت')):'أول يوم مستنيكي، يلا بينا 💪'.replace('مستنيكي',t('مستنيكي','مستنيك'))}</p><div class="bar" aria-hidden="true"><i style="width:${Math.round(n/all*100)}%"></i></div></header>`}
+
+function lastText(i,m){for(let w=week-1;w>0;w--){const e=log(w,day)?.ex?.[i];if(e&&(e.kg||e.reps.some(Boolean)))return `<span>🏆 ${w===week-1?'المرة اللي فاتت':'أسبوع '+w}</span><div dir="ltr">${m.bodyweight?'':`<b><u dir="rtl">${e.kg?esc(e.kg)+' كيلو':'–'}</u></b>`}${Array.from({length:m.sets},(_,s)=>`<i><u>${esc(e.reps[s]||'–')}</u></i>`).join('')}</div>`}return ''}
+
+function draw(note){
+  if(view==='month')return drawMonth();
+  const d=P.days.find(x=>x.n===day), l=log(week,day);
+  const month=S.due&&!S.sent?`<button class="month" data-go="month">📋 الشهر خلص! ${t('ابعتي','ابعت')} متابعة الشهر (حوالي 8 دقايق)</button>`:'';
+  let body='';
+  if(d.kind==='rest')body=`<div class="card done"><b>😴</b><h2>راحة</h2><p>العضلة بتكبر وإنت${F?'ي مرتاحة':' مرتاح'}. ${t('نامي كويس واشربي','نام كويس واشرب')} ميّتك.</p></div>`;
+  else{
+    body=`<div class="card dark"><h2>Day ${d.n} · ${esc(d.title)}</h2><p>${d.kind==='lift'?`🔥 إحماء 10 دقايق · ⏱️ راحة دقيقتين<br>💪 ${t('وقّفي وفاضل لك','وقّف وفاضل لك')} 2 لـ 3 عدات`:'مشي خفيف وبعده الحركات دي'}${P.inhaler?`<br>البخاخة ${t('جنبك','جنبك')} دايمًا`:''}</p></div>`;
+    body+=d.ex.map((e,i)=>d.kind==='lift'?`<div class="card ex"><h3>${e.tag?`<em>${esc(e.tag)}</em>`:''}${esc(e.name)}</h3><div class="dose">${e.sets} × ${esc(e.reps)}${e.side?' / side':''}</div><div class="last">${lastText(i,e)}</div><div class="grid" dir="ltr">${e.bodyweight?'':`<label class="kg">KG<input inputmode="decimal" autocomplete="off" data-num data-i="${i}" data-kg aria-label="${esc(e.name)} الوزن بالكيلو"></label>`}${Array.from({length:e.sets},(_,s)=>`<label>Set ${s+1}<input inputmode="numeric" autocomplete="off" data-num data-i="${i}" data-s="${s}" aria-label="${esc(e.name)} عدات المجموعة ${s+1}"></label>`).join('')}</div></div>`:`<div class="card ex"><h3>${esc(e.name)}</h3><div class="dose">${esc(e.dose)}</div></div>`).join('');
+    if(d.cardio)body+=`<div class="card"><label class="check"><input type="checkbox" name="cardio"><span>🚶 مشيت 20 دقيقة على سرعة 5</span></label></div>`;
+    if(P.knee)body+=scale('pain','ركبتك وجعتك قد إيه النهارده؟','مفيش وجع','وجع شديد',0,10);
+    body+=`<fieldset class="card" data-q="symptom"><legend>حصلك دوخة، أو وجع في صدرك، أو نهجان مش بيهدى؟</legend><div class="opts"><label><input type="radio" name="symptom" value="no"><span>لا</span></label><label><input type="radio" name="symptom" value="yes"><span>أيوه</span></label></div>${STOP()}</fieldset>`;
+  }
+  app.innerHTML=head()+(S.sent?sentCard():'')+(note?`<div class="card done" role="status"><b>✅</b><h2>${note}</h2></div>`:'')+month+
+    `<div class="weeks">${Array.from({length:P.weeks},(_,i)=>`<button data-week="${i+1}" aria-pressed="${week===i+1}">أسبوع ${i+1}</button>`).join('')}</div>`+
+    `<div class="days" dir="ltr">${P.days.map(x=>`<button data-day="${x.n}" class="${log(week,x.n)?'ok':''}" aria-pressed="${day===x.n}">${log(week,x.n)?'✓ ':''}${x.kind==='rest'?'6+7':x.n}<br>${esc(x.title)}</button>`).join('')}</div><form id="form">${body}</form>`+
+    (d.kind==='rest'?'':`<div class="save"><p class="err" id="err" role="alert" hidden></p><button id="save">${l?'حفظ التعديل':t('خلّصت، احفظي','خلّصت، احفظ')} ✅</button></div>`);
+  if(l&&d.kind==='lift')d.ex.forEach((e,i)=>{const v=l.ex[i];if(!v)return;const g=q=>app.querySelector(`[data-i="${i}"]${q}`);if(g('[data-kg]'))g('[data-kg]').value=v.kg;v.reps.forEach((r,s)=>{if(g(`[data-s="${s}"]`))g(`[data-s="${s}"]`).value=r})});
+  if(l&&app.querySelector('[name=cardio]'))app.querySelector('[name=cardio]').checked=l.cardio;
+  restore();
+}
+
+// بعد ما المتابعة تتبعت: زرار واتساب برسالة جاهزة، ويفضل موجود لحد الشهر الجديد
+function sentCard(){const m=`كابتن رضا، أنا ${S.name}. مليت فورم متابعة شهر ${P.block} ✅\nودي صور المتابعة 📸`;return `<div class="card done" role="status"><b>✅</b><h2>متابعة الشهر وصلتني، شكرًا!</h2><p style="margin:8px 0 14px">فاضل آخر خطوة: ${t('ابعتيلي','ابعتلي')} صور المتابعة على الواتساب، ${t('وعرّفيني','وعرّفني')} إنك ${t('مليتي','مليت')} الفورم.</p>${S.wa?`<a class="wa" target="_blank" rel="noopener" href="https://wa.me/${esc(S.wa)}?text=${encodeURIComponent(m)}">${t('كلميني','كلمني')} على الواتساب 📲</a><p class="small" style="margin-top:10px">الرسالة مكتوبة جاهزة. ${t('ارفقي الصور ودوسي','ارفق الصور ودوس')} إرسال.</p>`:''}</div>`}
+
+function drawMonth(){
+  const n=Object.keys(S.logs).filter(k=>P.days.find(d=>d.n===+k.split('-')[1])?.kind==='lift').length, all=P.weeks*P.days.filter(d=>d.kind==='lift').length;
+  app.innerHTML=head()+`<button class="month" data-go="log" style="background:#111">→ رجوع للتمرين</button>${party?`<div class="card done" role="status"><b>🎉</b><h2>مبروك! ${t('خلّصتي','خلّصت')} الشهر كله</h2><p>فاضل آخر خطوة: ${t('جاوبي','جاوب')} على المتابعة دي، حوالي 8 دقايق.</p></div>`:''}<form id="form"><div class="card dark"><h2 style="direction:rtl">متابعة الشهر 📋</h2><p>سجّلت${F?'ي':''} ${n} تمرينة من ${all}. ${t('جاوبي','جاوب')} بصراحة، عشان نظبط الشهر الجاي عليك${F?'ي':''}.</p></div>`+
+    (S.program.custom.length?`<div class="mine"><h3>⭐ مخصوص ليك${F?'ي':''} يا ${esc(S.name)}</h3><p class="small">من كلامنا في المكالمة ومن إجاباتك في أول فورم.</p></div>`+S.program.custom.map(q=>{const n='my_'+q.id;return q.type==='scale'?scale(n,esc(q.q),esc(q.lo),esc(q.hi),1,10):q.type==='text'?field(n,esc(q.q),''):(q.type==='many'?many:pick)(n,esc(q.q),q.opts)}).join(''):'')+
+    `<h3>1. الأرقام (اختياري)</h3>`+field('weight','وزنك دلوقتي كام كيلو؟',t('لو مش حابة، سيبيها فاضية','لو مش حابب، سيبها فاضية'),1)+field('waist','مقاس وسطك كام سم؟','عند السرة',1)+field('hips','مقاس الأرداف كام سم؟','عند أعرض حتة',1)+pick('clothes','لبسك بقى عامل إزاي؟',['أوسع','زي ما هو','أضيق'])+
+    `<h3>2. الالتزام</h3>`+pick('missed','لو فوّت'+(F?'ي':'')+' تمارين، إيه أكتر سبب؟',['مفوّتش حاجة','الوقت','التعب','الشغل','السفر','النفسية','الجيم'])+scale('food','التزمت'+(F?'ي':'')+' بالأكل قد إيه؟','خالص','جدًا',1,10)+pick('foodfeel','كمية الأكل كانت؟',['مناسبة','قليلة وبجوع','كتير عليا','مزهّقة'])+
+    `<h3>3. جسمك وصحتك</h3>`+scale('energy','طاقتك في اليوم؟','تعبان'+(F?'ة':''),'عالية',1,10)+scale('sleep','نومك؟','وحش','ممتاز',1,10)+scale('stress','ضغطك النفسي؟','رايق'+(F?'ة':''),'مضغوط'+(F?'ة':'')+' جدًا',1,10)+scale('pain',P.knee?'وجع الركبة آخر أسبوع؟':'أي وجع في المفاصل؟','مفيش','شديد',0,10)+many('painwhere','فيه وجع في مكان من دول؟',['مفيش','ركبة','أسفل الضهر','كتف','رقبة','كوع أو رسغ','حوض','كاحل'])+many('symptoms','حصل أي حاجة من دول الشهر ده؟',['مفيش','دوخة','وجع في الصدر','نهجان شديد','إغماء'].concat(P.inhaler?['أزمة ربو']:[]))+(P.inhaler?pick('inhaler','احتجت'+(F?'ي':'')+' البخاخة في التمرين كام مرة؟',['ولا مرة','مرة أو مرتين','أكتر من كده']):'')+field('health','حاجة صحية جديدة؟','إصابة، دوا جديد،'+t(' حمل،','')+' أو كلام دكتور')+
+    `<h3>4. التمارين</h3>`+pick('level','البرنامج كله كان؟',['سهل','مناسب','صعب'])+pick('left','في آخر مجموعة، كان فاضل لك كام عدة؟',['ولا عدة','عدة واحدة','2 لـ 3','4 أو أكتر'])+pick('time','التمرينة بتاخد قد إيه؟',['أقل من ساعة','ساعة لساعة ونص','أكتر من ساعة ونص'])+`<div class="card"><b class="q">${t('غيّري','غيّر')} بس التمارين اللي فيها مشكلة</b>${[...new Set(P.days.filter(d=>d.kind==='lift').flatMap(d=>d.ex.map(e=>e.name)))].map((n,i)=>`<div class="rate"><label for="r${i}">${esc(n)}</label><select class="field" id="r${i}" name="rate${i}" data-ex="${esc(n)}"><option value="">👍 تمام</option><option value="feel">😐 مش حاسس${F?'ة':''} بيها</option><option value="pain">🔴 بتوجعني</option><option value="swap">🔁 عايز${F?'ة':''} أغيّرها</option></select></div>`).join('')}</div>`+select('best','أكتر تمرينة حبيت'+(F?'يها':'ها')+'؟')+field('machine','فيه جهاز مش موجود أو زحمة دايمًا؟','')+
+    `<h3>5. الشهر الجاي</h3>`+scale('days','تقدر'+(F?'ي':'')+' تتمرن'+(F?'ي':'')+' كام يوم في الأسبوع؟','','',2,6)+many('focus','عايز'+(F?'ة':'')+' نركّز على إيه؟',['Glutes','الرجل','الضهر','الكتف','الدراع','الصدر','البطن'])+field('better','إيه اللي حسيت'+(F?'ي':'')+' إنه اتحسّن؟','')+field('next','إيه اللي لسه متحسّنش زي ما '+t('عايزة','عايز')+'؟','')+field('plan','عندك مناسبة أو سفر أو امتحان الشهر الجاي '+t('حابة تعرفيني','حابب تعرّفني')+' بيه؟','')+field('other','أي حاجة تانية؟','')+
+    `<div class="card small">📸 ${t('ابعتيلي','ابعتلي')} صور المتابعة على الواتساب، مش هنا.</div></form><div class="save"><p class="err" id="err" role="alert" hidden></p><button id="save">${t('ابعتي','ابعت')} المتابعة ✅</button></div>`;
+  restore();
+}
+
+function values(){const o={};app.querySelectorAll('#form input,#form select,#form textarea').forEach((e,i)=>{const id=e.name?e.name+(e.type==='radio'||e.type==='checkbox'?':'+e.value:''):e.dataset.i+':'+(e.dataset.s??'kg');o[id]=e.type==='radio'||e.type==='checkbox'?e.checked:e.value});return o}
+function restore(){const v=store.get(draftKey());if(v)app.querySelectorAll('#form input,#form select,#form textarea').forEach(e=>{const r=e.type==='radio'||e.type==='checkbox',id=e.name?e.name+(r?':'+e.value:''):e.dataset.i+':'+(e.dataset.s??'kg');if(id in v)r?e.checked=v[id]:e.value=v[id]});stopBox()}
+const val=n=>app.querySelector(`[name="${n}"]:checked`)?.value??'', txt=n=>app.querySelector(`[name="${n}"]`)?.value??'';
+function stopBox(){const s=document.getElementById('stop');if(s)s.hidden=val('symptom')!=='yes'}
+function fail(m,q){const e=document.getElementById('err');e.textContent=m;e.hidden=false;if(q)app.querySelector(`[data-q="${q}"]`)?.scrollIntoView({behavior:'smooth',block:'center'})}
+
+function save(){
+  if(busy)return;let fn,x;
+  if(view==='month'){
+    x={};['weight','waist','hips','health','machine','better','next','plan','other','best'].forEach(n=>x[n]=txt(n));['clothes','missed','food','foodfeel','energy','sleep','stress','pain','inhaler','level','left','time','days'].forEach(n=>x[n]=val(n));
+    ['painwhere','symptoms','focus'].forEach(n=>x[n]=[...app.querySelectorAll(`[name=${n}]:checked`)].map(e=>e.value).join('، '));
+    x.ex={};app.querySelectorAll('[data-ex]').forEach(e=>{if(e.value)x.ex[e.dataset.ex]=e.value});
+    x.my={};S.program.custom.forEach(q=>{const n='my_'+q.id;x.my[q.id]=q.type==='text'?txt(n):q.type==='many'?[...app.querySelectorAll(`[name=${n}]:checked`)].map(e=>e.value):val(n)});
+    const own=S.program.custom.find(q=>q.need&&!x.my[q.id].length);if(own)return fail('فاضل سؤال هنا 👆','my_'+own.id);
+    const miss=['missed','food','foodfeel','energy','sleep','stress','pain','symptoms',...(P.inhaler?['inhaler']:[]),'level','left','time','days'].find(n=>x[n]==='');if(miss)return fail('فاضل سؤال هنا 👆',miss);fn='saveCheckin';
+  }else{
+    const d=P.days.find(q=>q.n===day);if(!val('symptom'))return fail('فاضل السؤال الأخير 👆','symptom');
+    x={week,day,cardio:!!app.querySelector('[name=cardio]')?.checked,pain:val('pain'),symptom:val('symptom')==='yes',ex:d.kind==='lift'?d.ex.map((e,i)=>({kg:app.querySelector(`[data-i="${i}"][data-kg]`)?.value??'',reps:Array.from({length:e.sets},(_,s)=>app.querySelector(`[data-i="${i}"][data-s="${s}"]`).value)})):[]};
+    if(d.kind==='lift'&&!x.ex.some(e=>e.reps.some(Boolean)))return fail(t('اكتبي','اكتب')+' عدات تمرينة واحدة على الأقل');fn='saveWorkout';
+  }
+  x.block=P.block;
+  const b=document.getElementById('save'),label=b.textContent,key=draftKey(),danger=x.symptom===true;busy=true;b.disabled=true;b.textContent='بيحفظ...';
+  call(fn,x,s=>{busy=false;saves++;const was=view,first=s.due&&!S.due&&!s.sent&&!danger;use(s);keep();store.set(key,null);view=first?'month':'log';party=first;
+    if(was!=='month'&&!danger)[week,day]=next();
+    draw(was==='month'?'':danger?'اتسجّل. '+t('كلمي','كلم')+' كابتن رضا قبل التمرينة الجاية.':'اتحفظ! برافو عليك'+(F?'ي':'')+' 💪');window.scrollTo({top:0,behavior:'smooth'});
+  },e=>{busy=false;b.disabled=false;b.textContent=label;if(/block/.test(e?.message))return fail('نزل لك برنامج شهر جديد. '+t('اقفلي الصفحة وافتحيها','اقفل الصفحة وافتحها')+' تاني.');fail(/number/.test(e?.message)?'فيه رقم مش مظبوط، '+t('راجعيه','راجعه'):'متحفظش. '+t('شوفي النت وجربي','شوف النت وجرب')+' تاني، اللي كتبت'+(F?'يه':'ه')+' لسه موجود هنا.')});
+}
+app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||busy)return;e.preventDefault();touched=true;if(b.id==='again')return refresh();
+  if(b.id==='save')return save();party=false;if(b.dataset.go)view=b.dataset.go;if(b.dataset.week)week=+b.dataset.week;if(b.dataset.day)day=+b.dataset.day;draw();if(b.dataset.go)window.scrollTo(0,0)});
+app.addEventListener('submit',e=>e.preventDefault());
+app.addEventListener('input',e=>{touched=true;if(e.target.matches('[data-num]')){const v=digits(e.target.value);if(v!==e.target.value)e.target.value=v}
+  if(e.target.type==='checkbox'&&e.target.name!=='cardio'&&e.target.checked){const no=v=>v.startsWith('مفيش');app.querySelectorAll(`[name=${e.target.name}]`).forEach(c=>{if(no(e.target.value)!==no(c.value))c.checked=false})}
+  stopBox();const er=document.getElementById('err');if(er)er.hidden=true;store.set(draftKey(),values())});
+
+const stateKey='rx-state-'+String(K).slice(0,16), keep=()=>{if(!DATA)store.set(stateKey,S)};
+function call(fn,x,ok,no){
+  if(DATA)return google.script.run.withSuccessHandler(ok).withFailureHandler(no)[fn](K,x);
+  const c=new AbortController(),timer=setTimeout(()=>c.abort(),60000);
+  fetch(API,{method:'POST',body:JSON.stringify({fn,k:K,x}),signal:c.signal,credentials:'omit'}).then(r=>r.json()).then(j=>{if(j.error)throw new Error(j.error);return j.ok}).finally(()=>clearTimeout(timer)).then(ok,no);
+}
+const plain=(h,p,again)=>{app.innerHTML=`<header><div class="top">${LOGO}</div></header><div class="card done" role="status"><h2>${h}</h2><p style="margin-top:8px">${p}</p>${again?'<button class="month" id="again" style="margin-top:14px">جرّب تاني</button>':''}</div>`};
+const badLink=()=>plain('اللينك ده مش شغال','افتح آخر لينك بعتهولك كابتن رضا.');
+/** يجيب آخر نسخة من Google من غير ما يعطّل اللي بيكتب. */
+function refresh(){
+  const at=saves;if(!S)plain('ثواني وتمرينك يبقى قدامك 💪','أول مرة بس بتاخد شوية.');
+  call('state',{},s=>{
+    if(busy||at!==saves)return; // حفظ حصل في النص، ونسخته أحدث
+    const same=S&&JSON.stringify(S)===JSON.stringify(s),fresh=!S||S.program.block!==s.program.block;if(same)return;
+    use(s);keep();
+    if(fresh||!touched){view='log';[week,day]=next();draw()}else if(!app.querySelector('#form')?.contains(document.activeElement))draw();
+  },e=>{if(/^link$/.test(e?.message)){S=null;store.set(stateKey,null);return badLink()}if(!S)plain('النت ضعيف شوية','مقدرناش نجيب تمرينك دلوقتي.',1)});
+}
+if(DATA){use(DATA.state);[week,day]=next();draw()}
+else if(!K)badLink();
+else{const s=store.get(stateKey);if(s){use(s);[week,day]=next();draw()}refresh();navigator.serviceWorker?.register('sw.js').catch(()=>{})}
+</script></body></html>
